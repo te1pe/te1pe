@@ -12,9 +12,8 @@
 ```
 
 <p align="center">
-  <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/Telegram-161b22?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>
-  <a href="YOUR_HH_URL"><img src="https://img.shields.io/badge/hh.ru-resume-D6001C?style=flat-square&labelColor=161b22" alt="hh.ru resume"></a>
+  <a href="https://t.me/kvarazhelly"><img src="https://img.shields.io/badge/Telegram-161b22?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
+  <a href="mailto:workmilleralex@gmal.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>
 </p>
 
 <br clear="right">
@@ -55,21 +54,21 @@ Work       ████████████  100%
   <img src="https://img.shields.io/badge/%2F%2F_backend-21262d?style=for-the-badge" alt="// backend">
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=java,spring,tomcat,python,golang,c,cpp&theme=dark&perline=9" alt="Java, Spring, Tomcat, Python, Go, C, C++">
+  <img src="./assets/skills/backend.svg" alt="Java, Spring, Tomcat, Python, Go, C, C++">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/%2F%2F_data_%26_infrastructure-21262d?style=for-the-badge" alt="// data & infrastructure">
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,sqlite,postgresql,firebase,numpy,pandas,jupyter,docker,bash&theme=dark&perline=9" alt="MySQL, SQLite, PostgreSQL, Firebase, NumPy, pandas, Jupyter, Docker, Bash">
+  <img src="./assets/skills/data-infrastructure.svg" alt="MySQL, SQLite, PostgreSQL, Firebase, NumPy, pandas, Jupyter, Docker, Bash">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/%2F%2F_tools_%26_workflow-21262d?style=for-the-badge" alt="// tools & workflow">
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,jira,xcode,idea,pycharm,vscode,vim,postman,swagger,figma&theme=dark&perline=6" alt="Git, GitHub, GitLab, Jira, Xcode, IntelliJ IDEA, PyCharm, VS Code, Vim, Postman, Swagger, Figma">
+  <img src="./assets/skills/tools-workflow.svg" alt="Git, GitHub, GitLab, Jira, Xcode, IntelliJ IDEA, PyCharm, VS Code, Vim, Postman, Swagger, Figma">
 </p>
 
 <!-- ===== PROJECTS ===== -->
